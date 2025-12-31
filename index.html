@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A little surprise for you 💖</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle, #1a001a, #000000);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.card {
+  background: rgba(255, 153, 204, 0.08);
+  border: 1px solid rgba(255, 153, 204, 0.2);
+  border-radius: 25px;
+  padding: 40px;
+  text-align: center;
+  width: 85%;
+  max-width: 350px;
+  backdrop-filter: blur(8px);
+}
+h1 {
+  font-size: 28px;
+  color: #ff99cc;
+}
+.subtitle {
+  font-size: 16px;
+  margin-bottom: 25px;
+  opacity: 0.8;
+}
+.heart {
+  font-size: 55px;
+  cursor: pointer;
+  color: #ff3399;
+  transition: transform 0.3s ease;
+}
+.heart:active {
+  transform: scale(1.5);
+}
+.message {
+  display: none;
+  font-size: 24px;
+  color: #ff80c0;
+  margin-top: 25px;
+  font-weight: 600;
+}
+.name {
+  margin-top: 10px;
+  font-size: 18px;
+  color: #ffb3d9;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+  <h1>A little surprise for you</h1>
+  <p class="subtitle">Before this year begins</p>
+  <div class="heart" onpointerdown="showMessage()" onpointerup="hideMessage()">💖</div>
+
+  <div class="message" id="msg">I love you my life 💕</div>
+  <div class="name">— Varsha ❤️</div>
+</div>
+
+<script>
+function showMessage(){
+  document.getElementById('msg').style.display = "block";
+}
+function hideMessage(){
+  document.getElementById('msg').style.display = "none";
+}
+</script>
+
+</body>
+  </html>
